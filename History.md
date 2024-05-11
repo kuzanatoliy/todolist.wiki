@@ -13,3 +13,9 @@
 [TL-7: actualize information](https://github.com/kuzanatoliy/todolist/issues/17)
 
 [TL-8: split application to monorepo](https://github.com/kuzanatoliy/todolist/issues/23)
+
+[TL-9: update @kuzanatoliorg/prettier-config package to modern version](https://github.com/kuzanatoliy/todolist/issues/26)
+
+[TL-10: use @kuzanatoliorg/commitlint-config package](https://github.com/kuzanatoliy/todolist/issues/27)
+
+[TL-11: update dependencies](https://github.com/kuzanatoliy/todolist/issues/28)
