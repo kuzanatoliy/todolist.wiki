@@ -19,3 +19,5 @@
 [TL-10: use @kuzanatoliorg/commitlint-config package](https://github.com/kuzanatoliy/todolist/issues/27)
 
 [TL-11: update dependencies](https://github.com/kuzanatoliy/todolist/issues/28)
+
+[TL-12: use node 22 for pipelines](https://github.com/kuzanatoliy/todolist/issues/29)
