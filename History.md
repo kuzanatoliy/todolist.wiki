@@ -21,3 +21,5 @@
 [TL-11: update dependencies](https://github.com/kuzanatoliy/todolist/issues/28)
 
 [TL-12: use node 22 for pipelines](https://github.com/kuzanatoliy/todolist/issues/29)
+
+[TL-13: add deployment to S3 bucket](https://github.com/kuzanatoliy/todolist/issues/30)
